@@ -33,6 +33,14 @@ Git · Jenkins · Jira
 
 ---
 
+### Certifications
+
+**Claude Certified Architect – Foundations** — Anthropic
+
+**Reinvention with Agentic AI** — Accenture
+
+---
+
 ### Elsewhere
 
 [justssk.dev](https://justssk.dev) ·
